@@ -7,19 +7,17 @@
   border: none;
 }
 
-/* The one big bar */
 window#waybar {
   background: transparent;
 }
 
 window#waybar > box {
-  background-color: @base;
+  background-color: alpha(@base, 0.7);
   color: @text;
   border-radius: 1rem;
-  border: 2px solid @surface1;
+  border: 2px solid alpha(@surface1, 0.7);
 }
 
-/* Workspaces */
 #workspaces {
   margin: 4px 0 4px 0.5rem;
 }
@@ -27,21 +25,23 @@ window#waybar > box {
 #workspaces button {
   color: @lavender;
   background: transparent;
+  box-shadow: none;
+  text-shadow: none;
   border-radius: 1rem;
-  padding: 0.2rem 0.5rem;
+  padding: 0 0.5rem;
+  margin: 2px;
 }
 
 #workspaces button.active {
   color: @sky;
-  background-color: @surface0;
+  background-color: alpha(@surface0, 0.7);
 }
 
 #workspaces button:hover {
   color: @sapphire;
-  background-color: @surface0;
+  background-color: alpha(@surface1, 0.7);
 }
 
-/* All modules: no individual boxes */
 #custom-music,
 #tray,
 #backlight,
@@ -55,7 +55,6 @@ window#waybar > box {
   margin: 0;
 }
 
-/* Colors */
 #custom-music       { color: @mauve; }
 #pulseaudio         { color: @maroon; }
 #backlight          { color: @yellow; }
