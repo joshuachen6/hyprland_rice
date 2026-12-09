@@ -1,0 +1,68 @@
+@import "mocha.css";
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 17px;
+  min-height: 0;
+  border: none;
+}
+
+/* The one big bar */
+window#waybar {
+  background: transparent;
+}
+
+window#waybar > box {
+  background-color: @base;
+  color: @text;
+  border-radius: 1rem;
+  border: 2px solid @surface1;
+}
+
+/* Workspaces */
+#workspaces {
+  margin: 4px 0 4px 0.5rem;
+}
+
+#workspaces button {
+  color: @lavender;
+  background: transparent;
+  border-radius: 1rem;
+  padding: 0.2rem 0.5rem;
+}
+
+#workspaces button.active {
+  color: @sky;
+  background-color: @surface0;
+}
+
+#workspaces button:hover {
+  color: @sapphire;
+  background-color: @surface0;
+}
+
+/* All modules: no individual boxes */
+#custom-music,
+#tray,
+#backlight,
+#clock,
+#battery,
+#pulseaudio,
+#custom-lock,
+#custom-power {
+  background: transparent;
+  padding: 0 0.8rem;
+  margin: 0;
+}
+
+/* Colors */
+#custom-music       { color: @mauve; }
+#pulseaudio         { color: @maroon; }
+#backlight          { color: @yellow; }
+#battery            { color: @green; }
+#battery.charging   { color: @green; }
+#battery.warning:not(.charging)  { color: @peach; }
+#battery.critical:not(.charging) { color: @red; }
+#clock              { color: @blue; }
+#custom-lock        { color: @lavender; }
+#custom-power       { color: @red; margin-right: 0.5rem; }
