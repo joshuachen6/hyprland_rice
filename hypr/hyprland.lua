@@ -254,6 +254,13 @@ hl.device({
 	sensitivity = 0,
 })
 
+-- Disable caps lock
+hl.config({
+	input = {
+		kb_options = "caps:none",
+	},
+})
+
 ---------------------
 ---- KEYBINDINGS ----
 ---------------------
