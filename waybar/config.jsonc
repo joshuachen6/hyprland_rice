@@ -70,10 +70,4 @@
         "scroll-step": 5,
         "on-click": "pavucontrol"
     },
-
-    "custom/lock": {
-        "tooltip": false,
-        "on-click": "hyprlock",
-        "format": "\uf023"
-    },
 }
