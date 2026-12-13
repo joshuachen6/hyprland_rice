@@ -43,7 +43,7 @@ window#waybar > box {
   background-color: alpha(@surface1, 0.7);
 }
 
-#custom-music,
+#custom-playerctl,
 #tray,
 #backlight,
 #clock,
@@ -56,7 +56,7 @@ window#waybar > box {
   margin: 0;
 }
 
-#custom-music       { color: @mauve; }
+#custom-playerctl       { color: @mauve; }
 #pulseaudio         { color: @maroon; }
 #backlight          { color: @yellow; }
 #battery            { color: @green; }

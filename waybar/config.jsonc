@@ -7,7 +7,7 @@
     "margin-right": 10,
 
     "modules-left": ["hyprland/workspaces"],
-    "modules-center": ["custom/music"],
+    "modules-center": ["custom/playerctl"],
     "modules-right": ["pulseaudio", "backlight", "battery", "clock", "tray"],
 
     "hyprland/workspaces": {
@@ -24,14 +24,17 @@
         "spacing": 10
     },
 
-    "custom/music": {
-        "format": "\uf001  {}",
-        "escape": true,
-        "interval": 5,
-        "tooltip": false,
-        "exec": "playerctl metadata --format='{{ title }}'",
-        "on-click": "playerctl play-pause",
-        "max-length": 50
+    "custom/playerctl": {
+          "interval": 1,
+          "format": "{icon} {text}",
+          "max-length": 40,
+          "exec": "~/.config/waybar/scripts/playerctl.sh",
+          "on-click": "playerctl play-pause",
+          "return-type": "json",
+          "format-icons": {
+              "Playing": "▶",
+              "Paused": "󰏤",
+          }
     },
 
     "clock": {
@@ -63,7 +66,7 @@
 
     "pulseaudio": {
         "format": "{icon} {volume}",
-        "format-muted": "\uf026 muted",
+        "format-muted": "\ueee8 {volume}",
         "format-icons": {
             "default": ["\uf026", "\uf027", "\uf028"]
         },
