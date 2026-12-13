@@ -76,10 +76,4 @@
         "on-click": "hyprlock",
         "format": "\uf023"
     },
-
-    "custom/power": {
-        "tooltip": false,
-        "on-click": "wlogout &",
-        "format": "\uf011"
-    }
 }
