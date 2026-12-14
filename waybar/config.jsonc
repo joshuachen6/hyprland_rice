@@ -39,9 +39,9 @@
 
     "clock": {
         "interval": 1,
-        "locale": "C",
-        "format": "\uf017 {:%H:%M:%S | %a %d %b}",
-        "format-alt": "\uf017 {:%H:%M:%S | %A %d %B %Y}",
+      "locale": "zh_CN.UTF-8",
+      "format": "{:L%m月%d日 %A %H:%M:%S}",
+      "format-alt": "{:L%Y年%m月%d日 %A}",
         "tooltip-format": "<tt><small>{calendar}</small></tt>"
     },
 

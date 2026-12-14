@@ -13,6 +13,20 @@
 -- You can (and should!!) split this configuration into multiple files
 -- Create your files separately and then require them like this:
 -- require("myColors")
+--
+hl.env("LANG", "zh_CN.UTF-8")
+hl.env("LANGUAGE", "zh_CN:en_US")
+
+-- Input method (fcitx5)
+hl.env("XMODIFIERS", "@im=fcitx")
+hl.env("QT_IM_MODULE", "fcitx")
+hl.env("SDL_IM_MODULE", "fcitx")
+
+hl.on("hyprland.start", function()
+	hl.exec_cmd("fcitx5 -d")
+end)
+
+hl.bind("SUPER + SPACE", hl.dsp.exec_cmd("fcitx5-remote -t"))
 
 ------------------
 ---- MONITORS ----
@@ -26,6 +40,8 @@ hl.monitor({
 	scale = 1.33,
 })
 
+-- Mirror the other display
+hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "auto", scale = 1, mirror = "eDP-1" })
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
